@@ -1,0 +1,15 @@
+streamlit>=1.40
+pandas
+numpy<2.6
+scikit-learn==1.7.2
+joblib
+pillow
+pypdf
+plotly
+fpdf
+tzdata
+
+tensorflow-cpu
+
+deep-translator
+streamlit-js-eval
